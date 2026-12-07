@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/davidokereke">LinkedIn</a> •
   <a href="mailto:docziet@gmail.com">Email</a> •
-  <a href="https://github.com/Docziet">GitHub</a>
+  <a href="https://okerekedavid.vercel.app">Portfolio</a>
 </p>
 
 ---
